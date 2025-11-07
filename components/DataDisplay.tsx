@@ -57,7 +57,7 @@ function DataDisplay({ isLoading, students, setStudents, setIsEditModalVisible, 
 
                     
                     <Popconfirm
-                        title="Delete the task"
+                        title="Delete the student"
                         description={`Delete student ${record.id} - ${record.name}`}
                         onConfirm={() => removeStudent(record.id)}
                         okText="Yes"
